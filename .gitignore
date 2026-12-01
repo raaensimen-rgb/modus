@@ -1,0 +1,7 @@
+# Pinegrow (lokal visuell redigering)
+_pgbackup/
+_pginfo/
+pinegrow.json
+
+# macOS
+.DS_Store
